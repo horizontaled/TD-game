@@ -3987,6 +3987,9 @@ MonoBehaviour:
   card0Prefab: {fileID: 3761177547850503679, guid: 5c940d00142caba40ae3616de3e5021f, type: 3}
   card1Prefab: {fileID: 0}
   card2Prefab: {fileID: 0}
+  card0Cost: 5
+  card1Cost: 25
+  card2Cost: 30
   pathMask:
     serializedVersion: 2
     m_Bits: 8
@@ -4002,7 +4005,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8cb55d06126c76443b57a0dbdddd3c43, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Energysystem
-  defaultCurrency: 15
+  defaultCurrency: 5
   currency: 0
 --- !u!114 &2128900606
 MonoBehaviour:
