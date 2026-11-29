@@ -225,12 +225,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 85fd90c63f99b22418de01764a792727, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Test
-  damage: 10
-  attackRate: 1
-  range: 3
-  enemyLayer:
-    m_Bits: 4294967295
-  nextAttackTime: 0
 --- !u!1 &183714888
 GameObject:
   m_ObjectHideFlags: 0
@@ -4307,6 +4301,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 8
   placeSound: {fileID: 8300000, guid: bed472ff74ffaf149bdd6e433cfa8a6a, type: 3}
+  LockSound: {fileID: 8300000, guid: 6ab552b6d01b4d144b91f3846301b2bf, type: 3}
 --- !u!114 &2128900605
 MonoBehaviour:
   m_ObjectHideFlags: 0

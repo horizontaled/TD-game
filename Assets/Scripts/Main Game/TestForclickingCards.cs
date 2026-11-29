@@ -5,13 +5,15 @@ public class CardTest : MonoBehaviour
     public GameObject card0Prefab;
     public GameObject card1Prefab;
     public GameObject card2Prefab;
+    GameObject selectedPrefab; 
     public int card0Cost = 15;
     public int card1Cost = 25;
     public int card2Cost = 30;
     int selectedCost;
     [SerializeField] LayerMask pathMask;
-    GameObject selectedPrefab;
+    
     public AudioClip placeSound;
+    public AudioClip LockSound;
     void OnEnable()
     {
         var root = GetComponent<UIDocument>().rootVisualElement;
@@ -32,9 +34,19 @@ public class CardTest : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.Alpha3))
             SelectCard(card2Prefab,card2Cost);
     
+        
+        if (selectedPrefab != null && (Input.GetKeyDown(KeyCode.Alpha0) || Input.GetMouseButtonDown(1)))
+        { 
+            selectedPrefab = null;
+            Debug.Log("Selection cancelled");
+            return;
+        }  
+            
+            
         if (selectedPrefab == null || !Input.GetMouseButtonDown(0))
             return;
         
+            
         if (Physics.Raycast(Camera.main.ScreenPointToRay(Input.mousePosition), out RaycastHit hit))
         {
 
@@ -46,15 +58,19 @@ public class CardTest : MonoBehaviour
             
             if (!Energysystem.instance.Use(selectedCost))
             {
+                       if (LockSound != null) AudioSource.PlayClipAtPoint(LockSound, Camera.main.transform.position);
                 Debug.Log("Not enough energy");
                 return;
             }
-
+            
+            
             Instantiate(selectedPrefab, hit.point, Quaternion.identity);
             if (placeSound != null) AudioSource.PlayClipAtPoint(placeSound, Camera.main.transform.position);
             selectedPrefab = null;
+            
         }
     }
+    
     void SelectCard(GameObject card,int cost)
     {
         selectedPrefab = card;
