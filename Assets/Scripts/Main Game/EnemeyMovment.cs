@@ -21,6 +21,11 @@ public class EnemeyMovment : MonoBehaviour
     [SerializeField] private GameObject deathEffect;
     [SerializeField] private float effectLifetime = 2f;
     [SerializeField] private int damageToPlayer = 1;
+    
+    [Header("Audio")]
+    public AudioClip Attacksound;
+    public AudioClip Deathsound;
+    public AudioClip Hitsound;
 
     private Transform[] waypoints;
     private float health;
@@ -77,6 +82,7 @@ public class EnemeyMovment : MonoBehaviour
         if (isDead || reachedEnd) return;
 
         health -= amount;
+        if (Hitsound != null) AudioSource.PlayClipAtPoint(Hitsound, Camera.main.transform.position);
         SpawnEffect(hitEffect);
 
         if (health <= 0f)
@@ -89,6 +95,7 @@ public class EnemeyMovment : MonoBehaviour
         SpawnEffect(deathEffect);
         ScoreSystem.instance.Add(10);
         Waves.EnemiesAlive--;
+        if (Deathsound != null) AudioSource.PlayClipAtPoint(Deathsound, Camera.main.transform.position);
         Destroy(gameObject);
     }
 
@@ -105,6 +112,7 @@ public class EnemeyMovment : MonoBehaviour
             animator.SetTrigger(hitTrigger);
 
         yield return new WaitForSeconds(destroyDelay);
+        if (Attacksound != null) AudioSource.PlayClipAtPoint(Attacksound, Camera.main.transform.position);
         Health.instance.TakeDamage(damageToPlayer);
         Waves.EnemiesAlive--;
         Destroy(gameObject);

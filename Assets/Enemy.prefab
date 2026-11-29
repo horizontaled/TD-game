@@ -222,7 +222,7 @@ GameObject:
   - component: {fileID: 277244425257423044}
   m_Layer: 3
   m_Name: Enemy
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -337,6 +337,9 @@ MonoBehaviour:
   deathEffect: {fileID: 0}
   effectLifetime: 2
   damageToPlayer: 1
+  Attacksound: {fileID: 8300000, guid: e2d87f1d767ef6947887647a83b1b49e, type: 3}
+  Deathsound: {fileID: 8300000, guid: 02a34e1100468464ab238cbbd0c56b3c, type: 3}
+  Hitsound: {fileID: 8300000, guid: d656fa4c3acebf64a970011966d07174, type: 3}
 --- !u!54 &277244425257423044
 Rigidbody:
   m_ObjectHideFlags: 0
