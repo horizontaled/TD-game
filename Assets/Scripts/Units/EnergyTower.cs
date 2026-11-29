@@ -5,6 +5,7 @@ public class EnergyTower : MonoBehaviour
     public int incomeValue;
     public float interval;
     public GameObject EnergyIcon;
+    public AudioClip EnergySound;
        void Start()
     {
         Debug.Log("EnergyTower");
@@ -17,11 +18,12 @@ public class EnergyTower : MonoBehaviour
         StartCoroutine(Interval());
     }
     public void IncreaseIncome()
-    {
+    { 
+        if (EnergySound != null) AudioSource.PlayClipAtPoint(EnergySound, Camera.main.transform.position);
         Energysystem.instance.Gain(incomeValue);
-        StartCoroutine(CoinIndication());
+        StartCoroutine(EnergyIndication());
     }  
-    IEnumerator CoinIndication()
+    IEnumerator EnergyIndication()
     {
         EnergyIcon.SetActive(true);
         yield return new WaitForSeconds(0.5f);

@@ -129,6 +129,7 @@ MonoBehaviour:
   incomeValue: 1
   interval: 6
   EnergyIcon: {fileID: 3379664310562302703}
+  EnergySound: {fileID: 8300000, guid: f5b4528b59e0cd34aad111d183b4892e, type: 3}
 --- !u!1001 &7445127799648729332
 PrefabInstance:
   m_ObjectHideFlags: 0

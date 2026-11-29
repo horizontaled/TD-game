@@ -11,6 +11,7 @@ public class CardTest : MonoBehaviour
     int selectedCost;
     [SerializeField] LayerMask pathMask;
     GameObject selectedPrefab;
+    public AudioClip placeSound;
     void OnEnable()
     {
         var root = GetComponent<UIDocument>().rootVisualElement;
@@ -50,6 +51,7 @@ public class CardTest : MonoBehaviour
             }
 
             Instantiate(selectedPrefab, hit.point, Quaternion.identity);
+            if (placeSound != null) AudioSource.PlayClipAtPoint(placeSound, Camera.main.transform.position);
             selectedPrefab = null;
         }
     }

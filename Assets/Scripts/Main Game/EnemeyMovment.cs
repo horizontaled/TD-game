@@ -48,6 +48,7 @@ public class EnemeyMovment : MonoBehaviour
     {
         if (Time.timeScale == 0f) return;
         if (!reachedEnd && !isDead) Move();
+        
     }
 
     private void Move()
