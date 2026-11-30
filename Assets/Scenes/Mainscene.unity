@@ -3083,6 +3083,26 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7918335002988649766, guid: 16e599d159dcb5342a0a06334caf5da3, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0dae66f6eaacc0f428883a94ed71dea6, type: 2}
+    - target: {fileID: -7918335002988649766, guid: 16e599d159dcb5342a0a06334caf5da3, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0dae66f6eaacc0f428883a94ed71dea6, type: 2}
+    - target: {fileID: -5610832936595009893, guid: 16e599d159dcb5342a0a06334caf5da3, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1651.7134
+      objectReference: {fileID: 0}
+    - target: {fileID: -5610832936595009893, guid: 16e599d159dcb5342a0a06334caf5da3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -14.763
+      objectReference: {fileID: 0}
+    - target: {fileID: -5610832936595009893, guid: 16e599d159dcb5342a0a06334caf5da3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.0000013784
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 16e599d159dcb5342a0a06334caf5da3, type: 3}
       propertyPath: m_Name
       value: MapTD2
@@ -4269,7 +4289,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8cb55d06126c76443b57a0dbdddd3c43, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Energysystem
-  defaultCurrency: 20
+  defaultCurrency: 10
   currency: 0
 --- !u!114 &2128900606
 MonoBehaviour:
