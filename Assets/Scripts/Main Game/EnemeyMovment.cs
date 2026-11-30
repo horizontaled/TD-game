@@ -58,9 +58,10 @@ public class EnemeyMovment : MonoBehaviour
 
     private void Move()
     {
-        transform.position = Vector3.MoveTowards(
-            transform.position, waypoints[waypointIndex].position, speed * 0.15f);
-
+        Vector3 movement = waypoints[waypointIndex].position - transform.position;
+        transform.position = Vector3.MoveTowards(transform.position, waypoints[waypointIndex].position, speed * 0.15f);
+        Quaternion targetRotation = Quaternion.LookRotation(movement,Vector3.up);
+        gameObject.GetComponent<Rigidbody>().MoveRotation(Quaternion.Slerp(gameObject.GetComponent<Rigidbody>().rotation, targetRotation, 10f * Time.fixedDeltaTime));
         if (Vector3.Distance(transform.position, waypoints[waypointIndex].position) <= distanceToReach)
         {
             waypointIndex++;
@@ -113,7 +114,7 @@ public class EnemeyMovment : MonoBehaviour
 
         yield return new WaitForSeconds(destroyDelay);
         if (Attacksound != null) AudioSource.PlayClipAtPoint(Attacksound, Camera.main.transform.position);
-        Health.instance.TakeDamage(damageToPlayer);
+        Health.instance.TakeDamage(health);
         Waves.EnemiesAlive--;
         Destroy(gameObject);
     }

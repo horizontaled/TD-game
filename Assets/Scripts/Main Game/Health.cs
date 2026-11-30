@@ -8,7 +8,7 @@ public class Health : MonoBehaviour
     public int maxHealth = 10;
     public string gameOverScene = "GameOver";
 
-    private int health;
+    private float health;
     private Label label;
     private VisualElement fill;
 
@@ -27,7 +27,7 @@ public class Health : MonoBehaviour
         UpdateUI();
     }
 
-    public void TakeDamage(int amount)
+    public void TakeDamage(float amount)
     {
         health -= amount;
         UpdateUI();
