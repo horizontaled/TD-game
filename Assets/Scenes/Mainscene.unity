@@ -3039,6 +3039,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -8961359253771211100, guid: 16e599d159dcb5342a0a06334caf5da3, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 16e599d159dcb5342a0a06334caf5da3, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.42
@@ -4246,7 +4250,7 @@ MonoBehaviour:
   card1Prefab: {fileID: 0}
   card2Prefab: {fileID: 0}
   card0Cost: 5
-  card1Cost: 25
+  card1Cost: 20
   card2Cost: 30
   pathMask:
     serializedVersion: 2
@@ -4265,7 +4269,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8cb55d06126c76443b57a0dbdddd3c43, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Energysystem
-  defaultCurrency: 5
+  defaultCurrency: 20
   currency: 0
 --- !u!114 &2128900606
 MonoBehaviour:
@@ -4292,7 +4296,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2ba25b78eb6d8c2488f0a9d0c0acbfcf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
-  maxHealth: 50
+  maxHealth: 100
   gameOverScene: GameOver
 --- !u!1001 &1616435550002604016
 PrefabInstance:
