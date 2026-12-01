@@ -367,6 +367,7 @@ MonoBehaviour:
   Attacksound: {fileID: 8300000, guid: e2d87f1d767ef6947887647a83b1b49e, type: 3}
   Deathsound: {fileID: 8300000, guid: 02a34e1100468464ab238cbbd0c56b3c, type: 3}
   Hitsound: {fileID: 8300000, guid: d656fa4c3acebf64a970011966d07174, type: 3}
+  currentPoint: 0
 --- !u!1 &3116897536619417032
 GameObject:
   m_ObjectHideFlags: 0

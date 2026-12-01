@@ -28,11 +28,12 @@ public class EnemeyMovment : MonoBehaviour
     public AudioClip Hitsound;
 
     private Transform[] waypoints;
-    private float health;
+    public float health;
     private float speed;
     private int waypointIndex = 0;
     private bool reachedEnd = false;
     private bool isDead = false;
+    public float currentPoint;
     
     public void Init(Transform[] path)
     {
@@ -47,13 +48,13 @@ public class EnemeyMovment : MonoBehaviour
 
         if (animator == null)
             animator = GetComponentInChildren<Animator>();
+        currentPoint = 0;
     }
 
     private void Update()
     {
         if (Time.timeScale == 0f) return;
         if (!reachedEnd && !isDead) Move();
-        
     }
 
     private void Move()
@@ -65,6 +66,7 @@ public class EnemeyMovment : MonoBehaviour
         if (Vector3.Distance(transform.position, waypoints[waypointIndex].position) <= distanceToReach)
         {
             waypointIndex++;
+            currentPoint++;
             if (waypointIndex >= waypoints.Length)
             {
                 reachedEnd = true;

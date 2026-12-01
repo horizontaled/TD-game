@@ -1,0 +1,80 @@
+using System.Collections.Generic;
+using UnityEditor;
+using UnityEngine;
+using System.Collections;
+
+public class TurretScript : MonoBehaviour
+{
+    [SerializeField] public float damage;
+    [SerializeField] public float fireRate;
+    [SerializeField] public float range;
+    public List<GameObject> enemies = new List<GameObject>();
+    public GameObject selectedEnemy;
+
+    public bool isShooting = false;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        gameObject.GetComponent<SphereCollider>().radius = range;
+        enemies.RemoveAll(enem => enem == null);
+        selectedEnemy = null;
+        float highestPoint = float.MinValue;
+        foreach (GameObject instance in enemies)
+        {
+            EnemeyMovment enemy = instance.GetComponent<EnemeyMovment>();
+
+            if (enemy.currentPoint > highestPoint)
+            {
+                highestPoint = enemy.currentPoint;
+                selectedEnemy = instance;
+            }
+        }
+
+        if (selectedEnemy != null && !isShooting)
+        {
+            StartCoroutine(Shoot(selectedEnemy));
+        }
+    }
+
+    void OnTriggerEnter(Collider other)
+    {
+        if (other.CompareTag("Enemy"))
+        {
+            enemies.Add(other.gameObject);
+        }
+    }
+
+    void OnTriggerExit(Collider other)
+    {
+        enemies.Remove(other.gameObject);
+    }
+
+    public IEnumerator Shoot(GameObject target)
+    {
+        isShooting = true;
+        if (target != null)
+        {
+            Vector3 facing = target.transform.position - transform.position;
+            facing.y = 0f;
+            if (facing.sqrMagnitude > 0.001f)
+            {
+                transform.rotation = Quaternion.LookRotation(facing, Vector3.up) * Quaternion.Euler(0, - 90, 0);
+            }
+
+            target.GetComponent<EnemeyMovment>().TakeDamage(damage);
+        }
+        yield return new WaitForSeconds(fireRate);
+        isShooting = false;
+    }
+
+    
+}
+
+
