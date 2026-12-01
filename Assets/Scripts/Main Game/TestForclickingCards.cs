@@ -60,6 +60,7 @@ public class CardTest : MonoBehaviour
             {
                        if (LockSound != null) AudioSource.PlayClipAtPoint(LockSound, Camera.main.transform.position);
                 Debug.Log("Not enough energy");
+                selectedPrefab = null;
                 return;
             }
             
