@@ -4267,7 +4267,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Test
   card0Prefab: {fileID: 3761177547850503679, guid: 5c940d00142caba40ae3616de3e5021f, type: 3}
-  card1Prefab: {fileID: 0}
+  card1Prefab: {fileID: 6862849975857749555, guid: eed97803a10944744b12d7d2ad4c7716, type: 3}
   card2Prefab: {fileID: 0}
   card0Cost: 5
   card1Cost: 20
