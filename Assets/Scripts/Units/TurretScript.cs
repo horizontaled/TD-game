@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using UnityEditor;
 using UnityEngine;
 using System.Collections;
+using Unity.VisualScripting;
 
 public class TurretScript : MonoBehaviour
 {
@@ -22,7 +23,12 @@ public class TurretScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        gameObject.GetComponent<SphereCollider>().radius = range;
+        var size = gameObject.GetComponent<BoxCollider>().size;
+        size.x = range;
+        gameObject.GetComponent<BoxCollider>().size = size;
+        var vector3 = gameObject.GetComponent<BoxCollider>().size;
+        vector3.z = range;
+        gameObject.GetComponent<BoxCollider>().size = vector3;
         enemies.RemoveAll(enem => enem == null);
         selectedEnemy = null;
         float highestPoint = float.MinValue;
@@ -59,7 +65,7 @@ public class TurretScript : MonoBehaviour
     public IEnumerator Shoot(GameObject target)
     {
         isShooting = true;
-        if (target != null)
+        if (target != null && Vector3.Distance(transform.position, target.transform.position) <= range)
         {
             Vector3 facing = target.transform.position - transform.position;
             facing.y = 0f;

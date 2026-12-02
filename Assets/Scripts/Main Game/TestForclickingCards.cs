@@ -65,7 +65,10 @@ public class CardTest : MonoBehaviour
             }
             
             
-            Instantiate(selectedPrefab, hit.point, Quaternion.identity);
+            GameObject newtower = Instantiate(selectedPrefab, hit.point, Quaternion.identity);
+            var vector3 = newtower.transform.position;
+            vector3.y = 0.12f;
+            newtower.transform.position = vector3;
             if (placeSound != null) AudioSource.PlayClipAtPoint(placeSound, Camera.main.transform.position);
             selectedPrefab = null;
             
