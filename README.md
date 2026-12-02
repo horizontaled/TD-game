@@ -3,7 +3,7 @@
 #  Electronics Vs Clankers 
 
 <!-- Replace with a banner or gameplay GIF -->
-<img src=""C:\Users\husse\Downloads\logo.png"" alt="Electronics Vs Clankers banner" width="700"/>
+<img src=""https://github.com/horizontaled/TD-game/commit/6353d4d819f1cb2ea82d9eac938e9b2acc4b2172#diff-843f28c65e372f3c2119fceabdedc6590846586b1705a32a9331c6826fc3cbf2"" alt="Electronics Vs Clankers banner" width="700"/>
 
 [ Play](#-play-the-game) · [ How to Play](#-how-to-play) · [ Team](#-team)
 
