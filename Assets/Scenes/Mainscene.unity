@@ -2664,12 +2664,12 @@ MonoBehaviour:
   - {fileID: 956351486}
   - {fileID: 566355212}
   timeBetweenWaves: 5
-  spawnInterval: 5
-  startEnemies: 1
-  extraEnemiesPerWave: 2
-  healthIncrease: 0.2
-  speedIncrease: 0.05
-  maxSpeedMultiplier: 3
+  spawnInterval: 0.87
+  startEnemies: 3
+  extraEnemiesPerWave: 5
+  healthIncrease: 0.91
+  speedIncrease: 5.56
+  maxSpeedMultiplier: 758.5
 --- !u!4 &1365179271
 Transform:
   m_ObjectHideFlags: 0

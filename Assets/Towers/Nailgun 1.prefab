@@ -116,7 +116,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TurretScript
   damage: 2
   fireRate: 0.2
-  range: 15
+  range: 30
   enemies: []
   selectedEnemy: {fileID: 0}
   isShooting: 0
@@ -166,5 +166,5 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 3.6250026, y: 0.54854155, z: 4.355182}
-  m_Center: {x: -0.3247401, y: 0.8399364, z: 0.46837845}
+  m_Size: {x: 4.0205426, y: 0.9019451, z: 4.355182}
+  m_Center: {x: -0.5225102, y: -0.30484468, z: 0.46837845}
