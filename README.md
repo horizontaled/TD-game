@@ -32,7 +32,7 @@ There is no final wave. It's endless, so it's just you against the score.
 | :-: | --- | --- |
 | <img src="Assets/Images/nailgun.png" alt="Electronics Vs Clankers banner" width="300"/> | **Nail Gun** | Fires and Targets nails at a single enemy |
 | <img src="Assets/Images/WhatsApp Image 2026-11-26 at 13.04.25.jpeg" alt="Electronics Vs Clankers banner" width="300"/> | **Fridge** | Fires ice cubes at a single enemy on one direction |
-| <img src="Assets/Images/Unit1.png" alt="Electronics Vs Clankers banner" width="300"/> | **Power Generator ** | Generates energy over time |
+| <img src="Assets/Images/Unit1.png" alt="Electronics Vs Clankers banner" width="300"/> | **Power Generator** | Generates energy over time |
 
 
 ##  The Clankers
