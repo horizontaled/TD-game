@@ -13,7 +13,7 @@
 
 ## The Story
 
-AI robots, the **Clankers**, have found the lake and they're coming to drain it dry. The only thing standing in their way is your pile of household electronics.
+AI robots, the **Clankers**, have found a lake in Antarctica and they're coming to drain it for there data centers. The only thing standing in their way is your pile of household electronics.
 
 Build your defense, survive wave after wave, and see how high you can push your score before the lake runs out.
 
@@ -30,9 +30,10 @@ There is no final wave. It's endless, so it's just you against the score.
 
 | | Unit | What it does |
 | :-: | --- | --- |
-| 🔨 | **Nail Gun** | Fires nails at a single enemy |
-| 🧊 | **Fridge** | Shoots ice cubes that slow down a single enemy |
-| 🔋 | **Power Generator** | Produces energy at a set interval so you can build more |
+| <img src="Assets/Images/nailgun.png" alt="Electronics Vs Clankers banner" width="300"/> | **Nail Gun** | Fires and Targets nails at a single enemy |
+| <img src="Assets/Images/WhatsApp Image 2026-11-26 at 13.04.25.jpeg" alt="Electronics Vs Clankers banner" width="300"/> | **Fridge** | Fires ice cubes at a single enemy on one direction |
+| <img src="Assets/Images/Unit1.png" alt="Electronics Vs Clankers banner" width="300"/> | **Power Generator ** | Generates energy over time |
+
 
 ##  The Clankers
 
