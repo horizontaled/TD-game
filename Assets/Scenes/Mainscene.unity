@@ -2299,6 +2299,7 @@ Terrain:
   m_AllowAutoConnect: 1
   m_EnableHeightmapRayTracing: 1
   m_EnableTreesAndDetailsRayTracing: 0
+  m_EnableHeightmapLODFrustumCulling: 1
   m_TreeMotionVectorModeOverride: 3
 --- !u!4 &1241981376
 Transform:
@@ -3657,6 +3658,7 @@ Terrain:
   m_AllowAutoConnect: 1
   m_EnableHeightmapRayTracing: 1
   m_EnableTreesAndDetailsRayTracing: 0
+  m_EnableHeightmapLODFrustumCulling: 1
   m_TreeMotionVectorModeOverride: 3
 --- !u!4 &1886614238
 Transform:
@@ -4186,8 +4188,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Test
   card0Prefab: {fileID: 3761177547850503679, guid: 5c940d00142caba40ae3616de3e5021f, type: 3}
-  card1Prefab: {fileID: 6862849975857749555, guid: eed97803a10944744b12d7d2ad4c7716, type: 3}
-  card2Prefab: {fileID: 6433050765063001653, guid: 7aa6f045d3d236a41a15766528b2a2e0, type: 3}
+  card1Prefab: {fileID: 6433050765063001653, guid: 7aa6f045d3d236a41a15766528b2a2e0, type: 3}
+  card2Prefab: {fileID: 6862849975857749555, guid: eed97803a10944744b12d7d2ad4c7716, type: 3}
   card0Cost: 5
   card1Cost: 20
   card2Cost: 30
