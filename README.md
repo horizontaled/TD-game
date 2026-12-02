@@ -50,7 +50,7 @@ Robots march along the path toward the lake. With every wave they get **tougher,
 ##  Screenshots
 
 <!-- Add screenshots to /docs and update the paths -->
-| Gameplay | Unit Cards | Game Over |
+| Title Screen | Gameplay | Card Deck |
 | :-: | :-: | :-: |
 | ![gameplay](docs/gameplay.png) | ![cards](docs/cards.png) | ![gameover](docs/gameover.png) |
 
