@@ -22,7 +22,7 @@ Build your defense, survive wave after wave, and see how high you can push your 
 1. **Pick a unit card** from the bar at the bottom of the screen with your mouse or pressing numpad 1 til 3.
 2. **Click** on a tile to place the unit. Units can't be placed on the enemy path.
 3. **Spending energy.** Every unit costs energy, and your Power Generators keep it flowing.
-4. **Survive.** Every clanker that reaches the lake drains its health. At zero, it's game over.
+4. **Survive.** Every clanker that reaches the lake drains more of the lakes health. At zero, it's game over for you!.
 
 There is no final wave. It's endless, so it's just you against the score.
 
@@ -32,12 +32,12 @@ There is no final wave. It's endless, so it's just you against the score.
 | :-: | --- | --- |
 | <img src="Assets/Images/nailgun.png" alt="Electronics Vs Clankers banner" width="300"/> | **Nail Gun** | Fires and Targets nails at a single enemy |
 | <img src="Assets/Images/WhatsApp Image 2026-11-26 at 13.04.25.jpeg" alt="Electronics Vs Clankers banner" width="300"/> | **Fridge** | Fires ice cubes at a single enemy on one direction |
-| <img src="Assets/Images/Unit1.png" alt="Electronics Vs Clankers banner" width="300"/> | **Power Generator ** | Generates energy over time |
+| <img src="Assets/Images/Unit1.png" alt="Electronics Vs Clankers banner" width="300"/> | **Power Generator** | Generates energy over time |
 
 
 ##  The Clankers
-
-Robots march along the path toward the lake. With every wave they get **tougher**, **faster** and **grew in numbers**.
+<p align="center"> <img src="Assets/Images/Game Over.jpg" alt="Electronics Vs Clankers banner" width="500"> </p>
+Robots march along the path toward the lake. With every wave they get **tougher, faster and grew in numbers**.
 
 ##  Features
 
