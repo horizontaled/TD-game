@@ -37,7 +37,7 @@ There is no final wave. It's endless, so it's just you against the score.
 
 ##  The Clankers
 <p align="center"> <img src="Assets/Images/Game Over.jpg" alt="Electronics Vs Clankers banner" width="500"> </p>
-Robots march along the path toward the lake. With every wave they get **tougher**, **faster** and **grew in numbers**.
+Robots march along the path toward the lake. With every wave they get **tougher, faster and grew in numbers**.
 
 ##  Features
 
