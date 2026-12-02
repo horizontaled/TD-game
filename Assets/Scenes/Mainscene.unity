@@ -4191,7 +4191,7 @@ MonoBehaviour:
   card1Prefab: {fileID: 6433050765063001653, guid: 7aa6f045d3d236a41a15766528b2a2e0, type: 3}
   card2Prefab: {fileID: 6862849975857749555, guid: eed97803a10944744b12d7d2ad4c7716, type: 3}
   card0Cost: 5
-  card1Cost: 20
+  card1Cost: 15
   card2Cost: 30
   pathMask:
     serializedVersion: 2
