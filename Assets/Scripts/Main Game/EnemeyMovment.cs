@@ -34,6 +34,7 @@ public class EnemeyMovment : MonoBehaviour
     private bool reachedEnd = false;
     private bool isDead = false;
     public float currentPoint;
+    private Coroutine slowRoutine;
     
     public void Init(Transform[] path)
     {
@@ -122,5 +123,23 @@ public class EnemeyMovment : MonoBehaviour
         Health.instance.TakeDamage(health);
         Waves.EnemiesAlive--;
         Destroy(gameObject);
+    }
+    
+    public void ApplySlow(float multiplier, float duration)
+    {
+        if (isDead || reachedEnd) return;
+
+        if (slowRoutine != null)
+            StopCoroutine(slowRoutine);
+
+        slowRoutine = StartCoroutine(SlowRoutine(multiplier, duration));
+    }
+
+    private IEnumerator SlowRoutine(float multiplier, float duration)
+    {
+        speed = moveSpeed * Waves.SpeedMultiplier * multiplier;
+        yield return new WaitForSeconds(duration);
+        speed = moveSpeed * Waves.SpeedMultiplier;
+        slowRoutine = null;
     }
 }
