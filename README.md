@@ -22,7 +22,7 @@ Build your defense, survive wave after wave, and see how high you can push your 
 1. **Pick a unit card** from the bar at the bottom of the screen with your mouse or pressing numpad 1 til 3.
 2. **Click** on a tile to place the unit. Units can't be placed on the enemy path.
 3. **Spending energy.** Every unit costs energy, and your Power Generators keep it flowing.
-4. **Survive.** Every clanker that reaches the lake drains its health. At zero, it's game over.
+4. **Survive.** Every clanker that reaches the lake drains more of the lakes health. At zero, it's game over for you!.
 
 There is no final wave. It's endless, so it's just you against the score.
 
