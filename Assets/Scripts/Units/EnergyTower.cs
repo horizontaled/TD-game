@@ -25,6 +25,10 @@ public class EnergyTower : MonoBehaviour
     }  
     IEnumerator EnergyIndication()
     {
+        foreach (ParticleSystem ps in gameObject.GetComponentsInChildren<ParticleSystem>())
+        {
+            ps.Play();
+        }
         EnergyIcon.SetActive(true);
         yield return new WaitForSeconds(0.5f);
         EnergyIcon.SetActive(false);
