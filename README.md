@@ -3,7 +3,7 @@
 #  Electronics Vs Clankers 
 
 <!-- Replace with a banner or gameplay GIF -->
-<img src=""Assets/Images/logo.png"" alt="Electronics Vs Clankers banner" width="700"/>
+<img src="Assets/Images/logo.png" alt="Electronics Vs Clankers banner" width="700"/>
 
 [ Play](#-play-the-game) · [ How to Play](#-how-to-play) · [ Team](#-team)
 
