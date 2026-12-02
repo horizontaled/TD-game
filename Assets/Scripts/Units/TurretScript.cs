@@ -24,10 +24,10 @@ public class TurretScript : MonoBehaviour
     void Update()
     {
         var size = gameObject.GetComponent<BoxCollider>().size;
-        size.x = range;
+        size.x = range*1.2f;
         gameObject.GetComponent<BoxCollider>().size = size;
         var vector3 = gameObject.GetComponent<BoxCollider>().size;
-        vector3.z = range;
+        vector3.z = range * 1.2f;
         gameObject.GetComponent<BoxCollider>().size = vector3;
         enemies.RemoveAll(enem => enem == null);
         selectedEnemy = null;
@@ -75,6 +75,10 @@ public class TurretScript : MonoBehaviour
             }
 
             target.GetComponent<EnemeyMovment>().TakeDamage(damage);
+            foreach (ParticleSystem ps in gameObject.GetComponentsInChildren<ParticleSystem>())
+            {
+                ps.Play();
+            }
         }
         yield return new WaitForSeconds(fireRate);
         isShooting = false;

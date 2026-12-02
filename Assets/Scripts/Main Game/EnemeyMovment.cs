@@ -86,7 +86,10 @@ public class EnemeyMovment : MonoBehaviour
 
         health -= amount;
         if (Hitsound != null) AudioSource.PlayClipAtPoint(Hitsound, Camera.main.transform.position);
-        SpawnEffect(hitEffect);
+        foreach (ParticleSystem ps in gameObject.GetComponentsInChildren<ParticleSystem>())
+        {
+            ps.Play();
+        }
 
         if (health <= 0f)
             Die();

@@ -39,7 +39,7 @@ public class Health : MonoBehaviour
 
     void UpdateUI()
     {
-        label.text = health + " / " + maxHealth;
-        fill.style.width = Length.Percent(Mathf.Max((int)health, 0) / maxHealth * 100f);
+        label.text = (int)health + " / " + maxHealth;
+        fill.style.width = Length.Percent(Mathf.Max(health, 0) / maxHealth * 100f);
     }
 }
