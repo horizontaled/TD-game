@@ -4196,6 +4196,10 @@ MonoBehaviour:
   pathMask:
     serializedVersion: 2
     m_Bits: 8
+  cardselction1Action: {fileID: -7319613549090227648, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  cardselction2Action: {fileID: -7397830476647916932, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  cardselction3Action: {fileID: 5964821105318895013, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  cancelKey3Action: {fileID: 1041565589141138992, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   placeSound: {fileID: 8300000, guid: bed472ff74ffaf149bdd6e433cfa8a6a, type: 3}
   LockSound: {fileID: 8300000, guid: 6ab552b6d01b4d144b91f3846301b2bf, type: 3}
 --- !u!114 &2128900605
