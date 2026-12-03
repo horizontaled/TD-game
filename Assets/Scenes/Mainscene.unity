@@ -2590,12 +2590,12 @@ MonoBehaviour:
   - {fileID: 879762053}
   - {fileID: 956351486}
   - {fileID: 566355212}
-  timeBetweenWaves: 5
-  spawnInterval: 0.87
+  timeBetweenWaves: 8
+  spawnInterval: 1
   startEnemies: 3
   extraEnemiesPerWave: 5
-  healthIncrease: 0.91
-  speedIncrease: 5.56
+  healthIncrease: 1.8
+  speedIncrease: 3
   maxSpeedMultiplier: 758.5
 --- !u!4 &1365179271
 Transform:
@@ -4210,7 +4210,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8cb55d06126c76443b57a0dbdddd3c43, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Energysystem
-  defaultCurrency: 100
+  defaultCurrency: 10
   currency: 0
 --- !u!114 &2128900606
 MonoBehaviour:
