@@ -5,7 +5,7 @@
 <!-- Replace with a banner or gameplay GIF -->
 <img src="Assets/Images/logo.png" alt="Electronics Vs Clankers banner" width="400"/>
 
-[ Play](#-play-the-game) · [ How to Play](#-how-to-play) · [ Team](#-team)
+[ Play](##-play-the-game) · [ How to Play](##-how-to-play) · [ Team](##-team)
 
 </div>
 
@@ -50,9 +50,9 @@ Robots march along the path toward the lake. With every wave they get **tougher,
 ##  Screenshots
 
 <!-- Add screenshots to /docs and update the paths -->
-| Title Screen | Gameplay | Card Deck |
-| :-: | :-: | :-: |
-| ![gameplay](docs/gameplay.png) | ![cards](docs/cards.png) | ![gameover](docs/gameover.png) |
+| Title Screen | Gameplay | 
+| :-: | :-: |
+| ![gameplay](Assets/Images/TitlescreenScreenshot.png) | ![cards](Assets/Images/GameplayScreenshot.png) |
 
 ##  Play the Game
 
