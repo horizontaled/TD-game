@@ -137,8 +137,11 @@ Audio: Sound effects (such as placing units and shooting) and background music m
 Particle System: Particle effects add visual feedback to actions such as hiting the enemy or killing them.
 
 
----
+## Generative AI Disclosure
 
+There were minor issues that need to be fixed by asking for help from Generative ai that would have noramly taken hours to figure out on our own due to some of them being niche bugs only other use of ai was the robots and they were harmed in the making of the game. 
+
+---
 <div align="center">
 
 Made for the Game Frameworks mini-game project · Creative Technologies
